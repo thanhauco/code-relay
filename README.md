@@ -10,14 +10,6 @@ Learn more at [coderelay.io](https://www.coderelay.io)
 
 ---
 
-## Looking for the repo for the back-end code?
-
-There isn't one, yet. Right now, I ([@mmulet](https://github.com/mmulet)) answer all emails personally.
-When code relay grows large enough that it needs an automated backend,
-I intend to build it using code relay, and it will be open source.
-
----
-
 The content is all plain html, but we do have some
 javascript for interactive animations and other fun things.
 In the true spirit of web-development, we have re-invented the wheel
